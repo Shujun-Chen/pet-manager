@@ -1,0 +1,6 @@
+# 数据文件（每个人数据不一样，不上传）
+pet_data.json
+
+# Python 缓存
+__pycache__/
+*.pyc
